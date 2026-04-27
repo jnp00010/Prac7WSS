@@ -1,6 +1,6 @@
 ## GitHub Copilot
 
-Se ha utilizado **GitHub Copilot** (Asistente IA) en el desarrollo de este proyecto para optimizar y mejorar varios aspectos del código.
+Se ha utilizado GitHub Copilot en el desarrollo de este proyecto para optimizar y mejorar varios aspectos del código.
 
 ### Áreas de Utilización
 

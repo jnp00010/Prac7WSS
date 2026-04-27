@@ -131,20 +131,3 @@ y mapearlos a marcadores en el mapa usando Leaflet.
 ### Paso 4: Mejorar la Interfaz
 Para mejorar la interfaz me ayudé de la IA para
 diseñar un layout moderno y atractivo, con colores suaves y tipografía clara.
-
-
-## Conclusión
-
-Este proyecto demuestra cómo combinar:
-- **Datos abiertos** (Wikidata)
-- **APIs web** (SPARQL)
-- **Visualización interactiva** (Leaflet)
-- **Diseño moderno** (HTML5/CSS3)
-
-Para crear una aplicación útil, educativa y visualmente atractiva.
-
----
-
-**Desarrollador**: Javier Navas Pulido  
-**Fecha**: 2026-04-27
-**Fuente de datos**: Wikidata (CC0 - Dominio Público)
